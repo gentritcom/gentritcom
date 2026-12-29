@@ -1,26 +1,21 @@
-# Gentrit Grajqevci
+<a href="https://gentrit.com/?from=github"><img src="header.png" width="100%" alt="Good design lets you go."></a>
 
-**Senior Designer & Design Engineer** · Toronto, Canada
+I'm Gentrit, a designer in Toronto. You came to do one thing. It should take a minute, and I work on that minute.
 
-I design and build AI-powered web products, from client websites to the tools a whole agency runs on.
+### Out now, free
 
-### Recent work
+- [Widgetwright](https://widgetwright.app/?from=github): matching Claude widgets for your iPhone. Recolour them all at once.
+- [North Pole Tonight](https://northpoletonight.com/?from=github): a snow globe you can fly into. There's an elf village inside.
 
-- **AI website audit:** a five-minute report that scores a site out of 100 and checks whether ChatGPT and Gemini recommend the business ([try it](https://www.candyboxmarketing.com/audit/website/))
-- **AI feedback app:** turns each client feedback session into a clear list of actions
-- **AI asset management for WordPress:** a plugin built for client sites
-- **Figma plugin:** built for the agency's design team
+### On the workbench
 
-Personal projects: desktop apps for Mac, Windows and Linux, built with AI coding agents.
+- [TAV](https://gentrit.com/projects/tav/?from=github): a voice assistant that picks up where you left off.
+- [Nullhand](https://gentrit.com/projects/nullhand/?from=github): say what you need done, then go put the kettle on.
+- [Mousewright](https://gentrit.com/projects/mousewright/?from=github): your mouse, with its own buttons for each app.
 
-### How I work with AI
+### With a coffee
 
-- **Prototype in code:** working prototypes instead of static mockups
-- **Lead the agents:** written design standards, and review before anything is accepted
-- **Own the result:** decisions on users, quality and accessibility stay with me
+- [Good Design](https://gentrit.com/good-design/?from=github): a four-minute film. All he wanted was a banana.
+- [The Gentys Design Awards](https://gentrit.com/gentys/?from=github): my favourite apps and websites. And a few I'd like to have a word with.
 
-### Toolkit
-
-Figma · Figma plugins · Design systems · HTML/CSS · WordPress · Claude Code · Motion design
-
-[LinkedIn](https://www.linkedin.com/in/gentritcom/) · [gentrit.com](https://gentrit.com)
+The rest is on [gentrit.com](https://gentrit.com/?from=github). Come and say hello.
